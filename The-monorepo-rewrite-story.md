@@ -1,6 +1,6 @@
 A short summary of what changed in v1
 
-> Additional (more practical) notes can be also found in [`CONTRIBUTING.md`](https://github.com/apify/apify-shared-js/blob/master/CONTRIBUTING.md).# ## ### 
+> Additional (more practical) notes can be also found in [`CONTRIBUTING.md`](https://github.com/apify/apify-shared-js/blob/master/CONTRIBUTING.md).
 
 ## Lerna with NPM 7 workspaces
 
