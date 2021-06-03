@@ -81,6 +81,7 @@ module.exports = {
 - usually the CI is used for shipping canary (dev) builds, but that means only publishing new versions to NPM
 - here we wanted to ship stable build, which also involves committing to the repository from CI
 - to allow pushing new commits, we need to use GH personal access token (plus obviously we need NPM publishing token)
+  - the **token needs to belong to user with admin rights** to the repository if we want to push to protected branch (especially if we have required reviews enforced)
 - to allow lerna to compute correct changelogs, we need to fetch the whole repository with all tags:
   ```
   -   uses: actions/checkout@v2
