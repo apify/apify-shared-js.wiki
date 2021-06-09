@@ -1,6 +1,12 @@
 A short summary of what changed in v1
 
-> Additional (more practical) notes can be also found in [`CONTRIBUTING.md`](https://github.com/apify/apify-shared-js/blob/master/CONTRIBUTING.md).
+- Issue with initial proposal: https://github.com/apify/apify-shared-js/issues/131
+- PR with implementation: https://github.com/apify/apify-shared-js/pull/137
+- Additional (more practical) notes can be also found in [`CONTRIBUTING.md`](https://github.com/apify/apify-shared-js/blob/master/CONTRIBUTING.md).
+- Example PRs of upgrade to v1:
+  - https://github.com/apify/apify-client-js/pull/174
+  - https://github.com/apify/apify-storage-local-js/pull/37
+  - https://github.com/apify/apify-js/pull/1051
 
 ## Lerna with NPM 7 workspaces
 
